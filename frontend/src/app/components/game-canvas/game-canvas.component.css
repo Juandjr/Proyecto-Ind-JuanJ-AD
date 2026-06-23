@@ -1,0 +1,149 @@
+.game-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a262f; /* Fondo plano a tono con el menú */
+  gap: 1.5rem;
+  overflow: hidden;
+}
+
+.game-canvas {
+  border: 4px solid #23323c;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+  background: #a2e8dd;
+  cursor: none;
+}
+
+.game-info {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.day-night-indicator {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  letter-spacing: 1px;
+}
+
+.game-controls {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.game-controls .btn-secondary {
+  background: linear-gradient(135deg, #2f4150 0%, #466575 100%);
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 0.95rem 1.5rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.game-controls .btn-secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 24px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #3b5567);
+}
+
+.game-controls .btn-secondary:active {
+  transform: translateY(0);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.game-over-modal {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+}
+
+.game-over-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(9, 18, 27, 0.85);
+  backdrop-filter: blur(4px);
+}
+
+.game-over-card {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 380px);
+  padding: 2rem;
+  border-radius: 18px;
+  background: #23323c;
+  border: 2px solid #2e414e;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+.game-over-card h2 {
+  margin: 0 0 0.75rem;
+  color: #7fffd4;
+  font-size: 2rem;
+}
+
+.game-over-card p {
+  margin: 0 0 1rem;
+  color: #a2b4c1;
+  font-size: 1rem;
+}
+
+.boton-modal {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.btn {
+  width: 100%;
+  padding: 0.95rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.btn-primary {
+  background: #7fffd4;
+  color: #1a262f;
+  border: 2px solid #58dbb1;
+  box-shadow: 0 8px 0px #3db390;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background: #9effe1;
+  box-shadow: 0 10px 0px #3db390;
+}
+
+/* Night mode: change container and canvas appearance when it's night */
+.game-container.night {
+  background-color: #0b1720;
+}
+
+.game-container.night .game-canvas {
+  background: #1c2d37;
+  border-color: #1a2a38;
+}
+

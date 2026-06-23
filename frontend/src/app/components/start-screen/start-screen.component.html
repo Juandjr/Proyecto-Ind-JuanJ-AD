@@ -1,0 +1,67 @@
+<div class="start-screen">
+  <button class="logout-button" type="button" (click)="onLogout()">
+    Cerrar sesión
+  </button>
+
+  <header class="game-header">
+    <h1 class="title">Resource Collector</h1>
+    <p class="subtitle">Sobrevive a la noche en comunidad</p>
+  </header>
+  
+  <div class="content-layout">
+    <!-- Columna Izquierda: Menú de Juego y Fogata Animada -->
+    <div class="menu-column">
+      <div class="campfire-container">
+        <div class="flame red-flame"></div>
+        <div class="flame orange-flame"></div>
+        <div class="flame yellow-flame"></div>
+        <div class="wood-log left-log"></div>
+        <div class="wood-log right-log"></div>
+      </div>
+      
+      <div class="menu-box">
+        <button class="menu-button play-button" (click)="onStartGame()">
+          Comenzar Juego
+        </button>
+        
+        <button class="menu-button leaderboard-button" (click)="onViewLeaderboard()">
+          Tabla de Puntuación
+        </button>
+      </div>
+    </div>
+    
+    <!-- Columna Derecha: Guía de Supervivencia -->
+    <div class="guide-column">
+      <div class="guide-card">
+        <h3>Guía de Supervivencia</h3>
+        <hr class="guide-divider" />
+        <ul class="guide-list">
+          <li>
+            <div class="guide-icon">🌲</div>
+            <div class="guide-text">
+              <strong>Recolecta Recursos:</strong> Muévete por el mapa para recolectar los recursos de madera verde.
+            </div>
+          </li>
+          <li>
+            <div class="guide-icon">🔥</div>
+            <div class="guide-text">
+              <strong>Alimenta la Fogata:</strong> Acércate a la fogata central para depositar tus recursos. Si la fogata se apaga, la noche se volverá peligrosa.
+            </div>
+          </li>
+          <li>
+            <div class="guide-icon">👾</div>
+            <div class="guide-text">
+              <strong>Sobrevive a la Noche:</strong> Al anochecer aparecerán monstruos morados. La luz de la fogata es tu único escudo contra ellos.
+            </div>
+          </li>
+          <li>
+            <div class="guide-icon">🎮</div>
+            <div class="guide-text">
+              <strong>Controles de Movimiento:</strong> Usa las teclas <strong>W, A, S, D</strong> o las <strong>flechas del teclado</strong> para desplazarte.
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
